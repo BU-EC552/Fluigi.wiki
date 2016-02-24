@@ -10,7 +10,13 @@ outputfile.write("This section contains the benchmarks and the generated outputs
 
 os.chdir(folder)
 for file in glob.glob("*.ini"):
-    outputfile.write("Intialization file: [ **"+ file + "** ](/CIDARLAB/Fluigi/wiki/Benchmarks/"+folder+"/"+file+") \n")
+    outputfile.write("##Intialization File: \n [ **"+ file + "** ](/CIDARLAB/Fluigi/wiki/Benchmarks/"+folder+"/"+file+") \n")
+
+for file in glob.glob("*.py"):
+    outputfile.write("##Generation Script: \n [ **"+ file + "** ](/CIDARLAB/Fluigi/wiki/Benchmarks/"+folder+"/"+file+") \n")
+    outputfile.write("``` \n")
+    outputfile.write(open(file).read() + "\n")
+    outputfile.write("``` \n")
     
 for file in glob.glob("*.uf"):
     outputfile.write("##Design File: \n [ **"+ file + "** ](/CIDARLAB/Fluigi/wiki/Benchmarks/"+folder+"/"+file+") \n")
