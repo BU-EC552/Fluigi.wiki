@@ -5,7 +5,7 @@ import glob
 import sys
 
 folder = sys.argv[1]
-outputfile = open(folder+".md","w+")
+outputfile = open("../"+folder+"_Benchmarks.md","w+")
 outputfile.write("This section contains the benchmarks and the generated outputs for the current stable version of Fluigi. \n")
 
 os.chdir(folder)
