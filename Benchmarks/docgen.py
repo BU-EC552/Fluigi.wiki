@@ -18,7 +18,7 @@ for file in glob.glob("*.uf"):
     outputfile.write(open(file).read() + "\n")
     outputfile.write("``` \n")
     outputfile.write("***Output Design*** \n")
-    outputfile.write("<img src=\"/CIDARLAB/Fluigi/wiki/Benchmarks/"+folder+"/"+file.replace(".uf", ".eps.png")
+    outputfile.write("<img src=\"/CIDARLAB/Fluigi/wiki/Benchmarks/"+folder+"/"+file.replace(".uf", "_device.eps.png")
 +"\" width=\"500>\" > \n")
 
 outputfile.close()
