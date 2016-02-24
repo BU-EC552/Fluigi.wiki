@@ -1,6 +1,7 @@
 This section contains the benchmarks and the generated outputs for the current stable version of Fluigi. 
 Intialization file: [ **fluigi.ini** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/fluigi.ini) 
-Design File: [ **flow_focus.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/flow_focus.uf) 
+##Design File: 
+ [ **flow_focus.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/flow_focus.uf) 
 ``` 
 DEVICE flow_focus
 
@@ -18,9 +19,10 @@ END LAYER
 
 
 ``` 
-***Output Design*** 
+##Output Design 
 <img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/flow_focus_device.eps.png" width="500>" > 
-Design File: [ **grad_cells.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/grad_cells.uf) 
+##Design File: 
+ [ **grad_cells.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/grad_cells.uf) 
 ``` 
 DEVICE grad_cells
 
@@ -64,9 +66,10 @@ END LAYER
 
 
 ``` 
-***Output Design*** 
+##Output Design 
 <img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/grad_cells_device.eps.png" width="500>" > 
-Design File: [ **hasty.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/hasty.uf) 
+##Design File: 
+ [ **hasty.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/hasty.uf) 
 ``` 
 DEVICE hasty
 
@@ -104,9 +107,10 @@ CHANNEL c23 from n2 3 to p5 1 w=100;
 END LAYER
 
 ``` 
-***Output Design*** 
+##Output Design 
 <img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/hasty_device.eps.png" width="500>" > 
-Design File: [ **logic4.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/logic4.uf) 
+##Design File: 
+ [ **logic04.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/logic04.uf) 
 ``` 
 DEVICE logic04
 
@@ -170,9 +174,10 @@ CHANNEL cc20 from b3 5 to la 23 w=50;
 
 END LAYER
 ``` 
-***Output Design*** 
-<img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/logic4_device.eps.png" width="500>" > 
-Design File: [ **multi_input.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/multi_input.uf) 
+##Output Design 
+<img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/logic04_device.eps.png" width="500>" > 
+##Design File: 
+ [ **multi_input.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/multi_input.uf) 
 ``` 
 DEVICE multi_input
 
@@ -215,9 +220,10 @@ CHANNEL cc4 from cp4 4 to v2 3 w=50;
 
 END LAYER
 ``` 
-***Output Design*** 
+##Output Design 
 <img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/multi_input_device.eps.png" width="500>" > 
-Design File: [ **net_mux.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/net_mux.uf) 
+##Design File: 
+ [ **net_mux.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/net_mux.uf) 
 ``` 
 DEVICE net_mux
 
@@ -344,9 +350,10 @@ END LAYER
 
 
 ``` 
-***Output Design*** 
+##Output Design 
 <img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/net_mux_device.eps.png" width="500>" > 
-Design File: [ **rotary16.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/rotary16.uf) 
+##Design File: 
+ [ **rotary16.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/rotary16.uf) 
 ``` 
 DEVICE rotary16
 
@@ -427,9 +434,10 @@ CHANNEL cc21 from rp 7 to cpb4 3 w=50;
 END LAYER
 
 ``` 
-***Output Design*** 
+##Output Design 
 <img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/rotary16_device.eps.png" width="500>" > 
-Design File: [ **rotary_cells.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/rotary_cells.uf) 
+##Design File: 
+ [ **rotary_cells.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/rotary_cells.uf) 
 ``` 
 DEVICE rotary_cells
 
@@ -486,9 +494,10 @@ CHANNEL cc13 from m2 8 to cb6 2 w=50;
 END LAYER
 
 ``` 
-***Output Design*** 
+##Output Design 
 <img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/rotary_cells_device.eps.png" width="500>" > 
-Design File: [ **simple.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/simple.uf) 
+##Design File: 
+ [ **simple.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/simple.uf) 
 ``` 
 DEVICE simple
 
@@ -511,9 +520,10 @@ CHANNEL c5 from cp1 2 to v1 4 w=50;
 CHANNEL c6 from cp2 2 to v2 4 w=50;
 END LAYER
 ``` 
-***Output Design*** 
+##Output Design 
 <img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/simple_device.eps.png" width="500>" > 
-Design File: [ **tdoplet.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/tdoplet.uf) 
+##Design File: 
+ [ **trdoplet.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/trdoplet.uf) 
 ``` 
 DEVICE tdroplet
 
@@ -543,5 +553,5 @@ CHANNEL cc2 from cp2 1 to m1 5 w=100;
 
 END LAYER
 ``` 
-***Output Design*** 
-<img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/tdoplet_device.eps.png" width="500>" > 
+##Output Design 
+<img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Thesis/trdoplet_device.eps.png" width="500>" > 
