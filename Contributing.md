@@ -1,5 +1,5 @@
 ##Contributing
-! NOTE: When in doubt call Krishna/Prashant
+! NOTE: When in doubt call @rkrishnasana / @vprashant1
 
 !! NOTE: Make sure you understand what is happening in all the steps before doing any of this
 
