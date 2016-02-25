@@ -7,26 +7,6 @@ This section contains the benchmarks and the generated outputs for the current s
 [ **net_test_fluigi.ini** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/net_test_fluigi.ini) 
 
 ##Design File: 
- [ **bank_test_01.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/bank_test_01.uf) 
-``` 
-DEVICE portbank01
-
-LAYER FLOW
-
-H BANK bank01 of 8 PORT r=100 dir=DOWN spacing=200 channelWidth=100;
-
-END LAYER
-
-LAYER CONTROL
-
-H BANK bank02 of 8 PORT r=100 dir=UP spacing=200 channelWidth=100;
-
-END LAYER
-
-``` 
-##Output Design 
-<img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/bank_test_01_device.eps.png" width="500">  
-##Design File: 
  [ **grad_gen_h.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/grad_gen_h.uf) 
 ``` 
 DEVICE grad_gen_h
@@ -621,6 +601,26 @@ END LAYER
 ``` 
 ##Output Design 
 <img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/node_test_01_device.eps.png" width="500">  
+##Design File: 
+ [ **portbank01.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/portbank01.uf) 
+``` 
+DEVICE portbank01
+
+LAYER FLOW
+
+H BANK bank01 of 8 PORT r=100 dir=DOWN spacing=200 channelWidth=100;
+
+END LAYER
+
+LAYER CONTROL
+
+H BANK bank02 of 8 PORT r=100 dir=UP spacing=200 channelWidth=100;
+
+END LAYER
+
+``` 
+##Output Design 
+<img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/portbank01_device.eps.png" width="500">  
 ##Design File: 
  [ **super_mux_01.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/super_mux_01.uf) 
 ``` 
