@@ -71,17 +71,17 @@ END LAYER
 ##Design File: 
  [ **grid_4_mixer.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/grid_4_mixer.uf) 
 ``` 
-DEVICE grid_4
+DEVICE grid_4_mixer
 
 LAYER FLOW
-H TREE m1 1 to 4 spacing=1200 flowChannelWidth=100 controlChannelWidth=50;
+H TREE m1 1 to 4 spacing=1200 flowChannelWidth=100;
 V MIXER n1 numBends=10 bendSpacing=100 bendLength=500 channelWidth=100;
 V MIXER n2 numBends=10 bendSpacing=100 bendLength=500 channelWidth=100;
 V MIXER n3 numBends=10 bendSpacing=100 bendLength=500 channelWidth=100;
 V MIXER n4 numBends=10 bendSpacing=100 bendLength=500 channelWidth=100;
-H TREE m2 4 to 1 spacing=1200 flowChannelWidth=100 controlChannelWidth=50;
+H TREE m2 4 to 1 spacing=1200 flowChannelWidth=100;
 PORT p1, p2 r=100;
-SQUARE CELL TRAP ct1, ct2, ct3, ct4, ct5, ct6, ct7, ct8, ct9, ct10, ct11, ct12, ct13, ct14, ct15, ct16 chamberWidth=100 chamberLength=100 chamberSpacing=20 channelWidth=100;
+SQUARE CELL TRAP ct1, ct2, ct3, ct4, ct5, ct6, ct7, ct8, ct9, ct10, ct11, ct12, ct13, ct14, ct15, ct16 chamberWidth=100 chamberLength=100 channelWidth=100;
 
 CHANNEL c1 from p1 3 to m1 1 w=100;
 CHANNEL c2 from m1 2 to n1 1 w=100;
@@ -227,32 +227,6 @@ END LAYER
 ``` 
 ##Output Design 
 <img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/hmux01_device.eps.png" width="500">  
-##Design File: 
- [ **hmux_test_01.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/hmux_test_01.uf) 
-``` 
-DEVICE hmux01;
-
-LAYER FLOW
-H IN MUX m1 of 8 PORT r=200 flowChannelWidth=100 controlChannelWidth=20;
-PORT p1 r=200;
-
-CHANNEL c1 from p1 4 to m1 1 w=100;
-END LAYER
-
-LAYER CONTROL
-PORT cp1, cp2, cp3, cp4, cp5, cp6 r=200;
-
-CHANNEL cc1 from cp1 3 to m1 2 w=20;
-CHANNEL cc2 from cp2 1 to m1 3 w=20;
-CHANNEL cc3 from cp3 3 to m1 4 w=20;
-CHANNEL cc4 from cp4 1 to m1 5 w=20;
-CHANNEL cc5 from cp5 3 to m1 6 w=20;
-CHANNEL cc6 from cp6 1 to m1 7 w=20;
-END LAYER
-
-``` 
-##Output Design 
-<img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/hmux_test_01_device.eps.png" width="500">  
 ##Design File: 
  [ **logic_test_01.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/logic_test_01.uf) 
 ``` 
