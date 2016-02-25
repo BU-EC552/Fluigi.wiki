@@ -248,36 +248,6 @@ END LAYER
 ##Output Design 
 <img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/hmux01_device.eps.png" width="500">  
 ##Design File: 
- [ **hmux_port_01.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/hmux_port_01.uf) 
-``` 
-DEVICE hmux01
-
-LAYER FLOW
-H MUX m1 1 to 8 spacing=1000 flowChannelWidth=100 controlChannelWidth=20;
-PORT p1 r=200;
-
-CHANNEL c1 from p1 3 to m1 1 w = 100;
-END LAYER
-
-LAYER CONTROL
-
-PORT cp1, cp2, cp3, cp4, cp5, cp6 r=200;
-
-CHANNEL cc1 from cp1 1 to m1 2 w=20;
-CHANNEL cc2 from cp2 3 to m1 3 w=20;
-CHANNEL cc3 from cp3 1 to m1 4 w=20;
-CHANNEL cc4 from cp4 3 to m1 5 w=20;
-CHANNEL cc5 from cp5 1 to m1 6 w=20;
-CHANNEL cc6 from cp6 3 to m1 7 w=20;
-
-END LAYER
-
-
-
-``` 
-##Output Design 
-<img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/hmux_port_01_device.eps.png" width="500">  
-##Design File: 
  [ **hmux_test_01.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/hmux_test_01.uf) 
 ``` 
 DEVICE hmux01;
