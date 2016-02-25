@@ -1,4 +1,4 @@
-DEVICE node01;
+DEVICE node_test_01
 
 LAYER FLOW
 
