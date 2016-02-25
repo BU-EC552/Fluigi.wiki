@@ -1,4 +1,4 @@
-DEVICE grad_gen_v_fan
+DEVICE grad_gen_v
 
 LAYER FLOW
 H BANK b of 4 PORT r=100 dir=DOWN spacing=1500 channelWidth=100;
