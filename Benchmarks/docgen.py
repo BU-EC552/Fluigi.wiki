@@ -4,6 +4,10 @@ import os
 import glob
 import sys
 
+def newline(outputfile):
+    outputfile.write("\n")
+
+
 folder = sys.argv[1]
 imgfiletype = sys.argv[2]
 preview = int(sys.argv[3])
@@ -16,6 +20,7 @@ os.chdir(folder)
 outputfile.write("##Intialization Files: \n") 
 for file in glob.glob("*.ini"):
     outputfile.write("[ **"+ file + "** ](/CIDARLAB/Fluigi/wiki/Benchmarks/"+folder+"/"+file+") \n")
+    newline(outputfile)
 
 for file in glob.glob("*.py"):
     outputfile.write("##Generation Script: \n [ **"+ file + "** ](/CIDARLAB/Fluigi/wiki/Benchmarks/"+folder+"/"+file+") \n")
