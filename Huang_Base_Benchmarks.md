@@ -1,6 +1,7 @@
 This section contains the benchmarks and the generated outputs for the current stable version of Fluigi. 
-##Intialization File: 
- [ **fluigi.ini** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/fluigi.ini) 
+##Intialization Files: 
+[ **fluigi.ini** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/fluigi.ini) 
+[ **net_test_fluigi.ini** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/net_test_fluigi.ini) 
 ##Design File: 
  [ **bank_test_01.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/bank_test_01.uf) 
 ``` 
@@ -352,7 +353,7 @@ END LAYER
 ##Design File: 
  [ **logic_test_03.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/logic_test_03.uf) 
 ``` 
-DEVICE logic04
+DEVICE logic_test_03
 
 LAYER FLOW
 

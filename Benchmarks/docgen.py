@@ -13,8 +13,9 @@ outputfile.write("This section contains the benchmarks and the generated outputs
 
 os.chdir(folder)
 
+outputfile.write("##Intialization Files: \n") 
 for file in glob.glob("*.ini"):
-    outputfile.write("##Intialization File: \n [ **"+ file + "** ](/CIDARLAB/Fluigi/wiki/Benchmarks/"+folder+"/"+file+") \n")
+    outputfile.write("[ **"+ file + "** ](/CIDARLAB/Fluigi/wiki/Benchmarks/"+folder+"/"+file+") \n")
 
 for file in glob.glob("*.py"):
     outputfile.write("##Generation Script: \n [ **"+ file + "** ](/CIDARLAB/Fluigi/wiki/Benchmarks/"+folder+"/"+file+") \n")
