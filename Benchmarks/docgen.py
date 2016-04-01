@@ -7,9 +7,11 @@ import sys
 def newline(outputfile):
     outputfile.write("\n")
 
-
+#First argument is the folder to read
 folder = sys.argv[1]
+#Second argument is img file type svg/eps
 imgfiletype = sys.argv[2]
+#Third argument is the number of devices to print the design code in the documentation (This is used for the generic grid designs)
 preview = int(sys.argv[3])
 
 outputfile = open("../"+folder+"_Benchmarks.md","w+")
