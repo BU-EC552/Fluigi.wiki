@@ -10,6 +10,7 @@ Welcome to the Fluigi wiki!
 1. [Initialization Parameters](/CIDARLAB/Fluigi/wiki/Initialization-Parameters)
 1. [Default Mint Parameter](/CIDARLAB/Fluigi/wiki/Dependencies)
 1. [Contributing](/CIDARLAB/Fluigi/wiki/Contributing)
+1. [Benchmarks](/CIDARLAB/Fluigi/wiki/Benchmarks)
 1. [Issues](/CIDARLAB/Fluigi/wiki/Issues)
 
 ##Building
