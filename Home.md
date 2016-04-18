@@ -13,7 +13,7 @@ Welcome to the Fluigi wiki!
 1. [Benchmarks](/CIDARLAB/Fluigi/wiki/Benchmarks)
 1. [Issues](/CIDARLAB/Fluigi/wiki/Issues)
 1. [Description of Algorithms](/CIDARLAB/Fluigi/wiki/Description-of-Algorithms)
-1. [Fluigi API Tutorials](/CIDAR/Fluigi/wiki/Fluigi-API-Tutorials)
+1. [Fluigi API Tutorials](/CIDARLAB/Fluigi/wiki/Fluigi-API-Tutorials)
 
 
 
