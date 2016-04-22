@@ -1,41 +1,10 @@
-# Create a Device from a Mint File
+# Summary
+
+As of v0.2.2 the `org.cidarlab.fluigi.fluigi.Fluigi ` has static methods that can be used to pass it the same parameters as used in the command line to execute the Fluigi funcitonality. Currently there are 2 methods that can be used to generate either from a Mint Device or a Verilog Description.
 
 ```
+public void processMintDevice(String designfilepath, String parameterfilepath, String outputoption) throws IOException{}
 
-//Setup the design tree 
-        Path absolutefilepath = Paths.get(inputPathName).toAbsolutePath();
-        File inputfile = absolutefilepath.toFile();
-
-        //Extract the name of the device
-        String dName = LibraryManager.extractNetlistDeviceName(inputfile);
-
-        //Setup the logger
-        Logger log = new Logger(dName);
-
-        //Setup the uflibrary devices
-        libraryManager = new LibraryManager(log);
-
-        //Setup the Design Tree for the PAR Sequences
-        designTree = new DesignTree(absolutefilepath, dName, log);
-        designTree.generateDesignTree();
-        designTree.fixDrawOffsets();
+public void processVerilogDevice(String designfilepath, String paramterfilepath, String outputoption) throws IOException {}
 
 ```
-
-# Place and Route the Device
-
-```
-
-        org.cidarlab.fluigi.log.Logger log = new org.cidarlab.fluigi.log.Logger("PAR_" + device.getName());
-        boolean routable = false;
-
-        try {
-            //Execute the Place and Route Algorithm
-            routable = PlaceAndRoute.par(device, log, it);
-        } catch (Exception ex) {
-            java.util.logging.Logger.getLogger(Fluigi.class.getName()).log(Level.SEVERE, null, ex);
-        }
-
-```
-
-
