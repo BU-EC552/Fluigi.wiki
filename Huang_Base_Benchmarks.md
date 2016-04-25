@@ -467,23 +467,6 @@ END LAYER
 ##Output Design 
 <img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/net_test_device.eps.png" width="500">  
 ##Design File: 
- [ **net_test_2.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/net_test_2.uf) 
-``` 
-DEVICE net_test_2
-
-LAYER FLOW
-END LAYER
-
-LAYER CONTROL
-PORT p1, p2, p3 r=100;
-NET from p3 1 to p1 4, p2 4 channelWidth=50;
-END LAYER
-
-
-``` 
-##Output Design 
-<img src="/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/net_test_2_device.eps.png" width="500">  
-##Design File: 
  [ **net_valve_test.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/net_valve_test.uf) 
 ``` 
 DEVICE net_valve_test
@@ -532,7 +515,7 @@ VALVE v13 on c12 w=200 l=100;
 VALVE v14 on c13 w=200 l=100;
 VALVE v15 on c14 w=200 l=100;
 VALVE v16 on c15 w=200 l=100;
-NET from cp4 1 to v16 4, v10 4, v11 4, v12 4, v13 4, v14 4, v15 4, v9 4 channelWidth=50;
+NET nt1 from cp4 1 to v16 4, v10 4, v11 4, v12 4, v13 4, v14 4, v15 4, v9 4 channelWidth=50;
 
 
 END LAYER
