@@ -701,12 +701,12 @@ END LAYER
 ##Design File: 
  [ **super_mux_03.uf** ](/CIDARLAB/Fluigi/wiki/Benchmarks/Huang_Base/super_mux_03.uf) 
 ``` 
-DEVICE super_mux
+DEVICE super_mux_03
 
 LAYER FLOW
 V BANK b1 of 8 PORT r=100 dir=RIGHT spacing=1500 channelWidth=100;
 V BANK b2 of 8 CELL TRAP numChambers=10 chamberWidth=100 chamberLength=100 chamberSpacing=30 spacing=1500 channelWidth=100;
-V TREE m1 8 to 1 spacing=1500 flowChannelWidth=100 controlChannelWidth=20;
+V TREE m1 8 to 1 spacing=1500 flowChannelWidth=100;
 H MUX m2 2 to 1 spacing=1500 flowChannelWidth=100 controlChannelWidth=20;
 H BANK b3 of 2 PORT r=100 dir=DOWN spacing=1500 channelWidth=100;
 PORT p1, p2 r=100;
@@ -772,6 +772,16 @@ CHANNEL c50 from b3 1 to m2 1 w=100;
 CHANNEL c51 from b3 2 to m2 2 w=100;
 
 END LAYER
+
+LAYER CONTROL
+
+PORT cp1, cp2 r=100;
+
+CHANNEL cx1 from cp1 2 to m2 4 w=20;
+CHANNEL cx2 from cp2 4 to m2 5 w=20;
+
+END LAYER
+
 
 ``` 
 ##Output Design 
