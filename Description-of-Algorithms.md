@@ -3,3 +3,4 @@
 1. [Grid Key Generation](/CIDARLAB/Fluigi/wiki/Grid-Key-Generation)
 1. [Hierarchical Design Parsing](/CIDARLAB/Fluigi/wiki/Hierarchical-Design-Parsing)
 1. [Control Sequence Generation](/CIDARLAB/Fluigi/wiki/Control-Sequence-Generation)
+1. [Staged Device Generation](/CIDARLAB/Fluigi/wiki/Staged-Device-Generation)
