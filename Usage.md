@@ -25,10 +25,12 @@ For a detailed reference on MINT, please check the [Wiki](https://github.com/CID
 
 ## Cello Workflow
 
+### Step 1 – Design Circuit on Cello
 ![](/CIDARLAB/Fluigi/wiki/img/Usage/step1.png)
 
+### Step 2 – Iterate/Optimize Design
 ![](/CIDARLAB/Fluigi/wiki/img/Usage/step2.png)
 
+### Step 3 – Run Fluigi in Cello Mode using the jobID
 ![](/CIDARLAB/Fluigi/wiki/img/Usage/step3.png)
 
-![](/CIDARLAB/Fluigi/wiki/img/Usage/step4.png)
