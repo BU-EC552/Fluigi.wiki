@@ -25,10 +25,10 @@ For a detailed reference on MINT, please check the [Wiki](https://github.com/CID
 
 ## Cello Workflow
 
-![](/CIDARLAB/Fluigi/wiki/img/step1.png)
+![](/CIDARLAB/Fluigi/wiki/img/Usage/step1.png)
 
-![](/CIDARLAB/Fluigi/wiki/img/step2.png)
+![](/CIDARLAB/Fluigi/wiki/img/Usage/step2.png)
 
-![](/CIDARLAB/Fluigi/wiki/img/step3.png)
+![](/CIDARLAB/Fluigi/wiki/img/Usage/step3.png)
 
-![](/CIDARLAB/Fluigi/wiki/img/step4.png)
+![](/CIDARLAB/Fluigi/wiki/img/Usage/step4.png)
