@@ -21,7 +21,13 @@ The Java flag [-Xmx????m] will ensure that ???? Megabytes of RAM is allocated fo
 
 ## MINT Workflow
 
+![](/CIDARLAB/Fluigi/wiki/img/Usage/Mint_Flow.png)
+
 For a detailed reference on MINT, please check the [Wiki](https://github.com/CIDARLAB/mint/wiki/).
+
+### MINT Library Folder
+
+The directory `/uflibrary` is the default library where Fluigi looks for MINT Deigns (`*.uf`, `*.json` files).
 
 ## Cello Workflow
 
