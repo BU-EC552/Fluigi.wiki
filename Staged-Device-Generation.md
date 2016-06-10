@@ -12,6 +12,21 @@
 ## Step 4 - Route control layer
 ![Step 4](/CIDARLAB/Fluigi/wiki/img/Staged-Device-Generation/step4.PNG)
 
+# Control Generation
+
+## List of Actions:
+- Load Cells
+- Grow Cells
+- Apply Signal
+- Flush Output
+
+## For each Action:
+1. Find start and stop vertices in flow layer graph
+2. Find shortest path between start and stop vertices
+3. Open all valves on path
+4. Close all valves not on path
+
+
 
 ##  Reference
 
