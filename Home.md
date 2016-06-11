@@ -1,8 +1,6 @@
-Welcome to the Fluigi wiki!
+![Fluigi Logo](/CIDARLAB/Fluigi/wiki/img/logo-Fluigi-color.png)
 
-# Fluigi
-
-## Contents
+# Contents
 
 1. Building
 1. [Usage](/CIDARLAB/Fluigi/wiki/Usage)
