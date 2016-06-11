@@ -1,3 +1,5 @@
+## Java
+
 Fluigi requires Java Runtime Environment (>1.8) to run.
 
 1. Please make sure that JRE is installed on your computer.
@@ -8,3 +10,9 @@ This can be checked by typing the following command in the command line:
 ```
 $ java -version
 ```
+
+## Cello Adapter
+
+The binary will can be found at:
+
+[celloadapter jar](https://github.com/CIDARLAB/celloadapter/releases)
