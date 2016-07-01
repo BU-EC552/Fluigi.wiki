@@ -7,3 +7,13 @@ Based on the observation made in [Issue #43](https://github.com/CIDARLAB/Fluigi/
 ## Implementation
 
 This will be incorporated into the Fluigi Parser. The on-exit device listener will conduct this routine.
+
+# Adjusting outermost nodes
+
+## About
+
+Based on all the generated outputs, it seems obvious that the outermost components must be moved to the edges of the design area.
+
+## Implementation
+
+This will be incorporated into the Place and route after the place stage. Probably after compaction.
