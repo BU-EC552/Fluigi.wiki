@@ -20,6 +20,21 @@ The flags are as follows:
 
 The Java flag [-Xmx????m] will ensure that ???? Megabytes of RAM is allocated for the Java virtual machine. This might be necessary in scenarios where the computer might by default allocate a smaller chunk of memory.
 
+## Error Codes
+
+| MINT Parameter              | Value |
+|-----------------------------|-------|
+| BAD_ARGS                    | 1000  |
+| NO_ARGS                     | 990   |
+| MISSING_ARG_VALUES          | 1100  |
+| BAD_INPUT                   | 1200  |
+| FILE_NOT_FOUND              | 1300  |
+| PAR_NOT_INITIALIZED         | 1400  |
+| PAR_FAILURE                 | 1500  |
+| DEVICE_NOT_FOUND            | 1600  |
+| MINT_PARSE_ERROR            | 1700  |
+| LIBRARY_MANAGER_PARSE_ERROR | 1800  |
+
 ## MINT Workflow
 
 ![](/CIDARLAB/Fluigi/wiki/img/Usage/Mint_Flow.png)
