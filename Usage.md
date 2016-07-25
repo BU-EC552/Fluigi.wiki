@@ -22,7 +22,7 @@ The Java flag [-Xmx????m] will ensure that ???? Megabytes of RAM is allocated fo
 
 ## Error Codes
 
-| MINT Parameter              | Value |
+| ERROR CODE                  | Value |
 |-----------------------------|-------|
 | BAD_ARGS                    | 1000  |
 | NO_ARGS                     | 990   |
