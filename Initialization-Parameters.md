@@ -8,12 +8,14 @@
 | **Photomask**                  |                                                                                                                                     |
 | maxDeviceWidth             | Maximum Wafer width                                                                                                                 |
 | maxDeviceLength            | Maximum Wafer Length                                                                                                                |
-| **Design Rules**               | (Measurements in um)                                                                                                                  |
+| **Design Rules For Place and Route**               | (Measurements in um)                                                                                                                  |
 | routingSpacing             |                                                                                                                                     |
 | portSpacing                |                                                                                                                                     |
 | channelSpacing             |                                                                                                                                     |
 | valveSpacing               |                                                                                                                                     |
-| componentSpacing           |                                                                                                                                     |
+| componentSpacing           |  
+|      
+| nodeSpacing                |                                                                                                            |
 | **Place and Route Parameters** |                                                                                                                                     |
 | iterations                 | Number of iterations PAR will undertake for every design                                                                            |
 | Simulated Annealing        |                                                                                                                                     |
