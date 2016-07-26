@@ -13,8 +13,7 @@
 | portSpacing                |                                                                                                                                     |
 | channelSpacing             |                                                                                                                                     |
 | valveSpacing               |                                                                                                                                     |
-| componentSpacing           |  
-|      
+| componentSpacing           |
 | nodeSpacing                |                                                                                                            |
 | **Place and Route Parameters** |                                                                                                                                     |
 | iterations                 | Number of iterations PAR will undertake for every design                                                                            |
