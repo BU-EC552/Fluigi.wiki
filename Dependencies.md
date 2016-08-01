@@ -13,6 +13,12 @@ $ java -version
 
 ## Cello Adapter
 
-The binary will can be found at:
+The binary can can be found at:
 
 [celloadapter jar](https://github.com/CIDARLAB/celloadapter/releases)
+
+## Alg4
+
+The binary can can be found at:
+
+[alg4 jar](http://algs4.cs.princeton.edu/code/)
