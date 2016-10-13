@@ -12,3 +12,11 @@ These new design rules are designed to make the Place and Route system agnostic 
 
 
 ------
+
+
+| Design Rule                  | Usage                           | TODO                                                                        |
+|------------------------------|---------------------------------|-----------------------------------------------------------------------------|
+| INTER_CHANNEL_SPACING_FACTOR | Channel::ElementOverrideMethods | Need to flush out the implementation for this to be manufacturing agnostic. |
+|                              |                                 |                                                                             |
+
+----
