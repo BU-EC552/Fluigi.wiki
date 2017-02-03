@@ -5,7 +5,7 @@
 To run the program, use:
 ```
 java [-Xmx????m] -jar fluigi filename [-i parameterFile] [-o output directory]
-              [-f output format] [-v|h]
+              [-f output format] [-c|h|d]
 ```
 The flags are as follows:
 
