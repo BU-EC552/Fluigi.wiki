@@ -4,18 +4,23 @@
 
 To run the program, use:
 ```
-java [-Xmx????m] -jar fluigi filename [-i parameterFile] [-o outputformat] [-v|h]
+java [-Xmx????m] -jar fluigi filename [-i parameterFile] [-o output directory]
+              [-f output format] [-v|h]
 ```
 The flags are as follows:
 
 ```
- -c,--cello        This enables Cello Mode of operation
- -d,--debug        This enables all the debug printing
- -h,--help         Show help information.
- -i,--init <arg>   Give the initialization (*.ini) file, 3D initalization (*_3d.ini) file.
- -o,--out <arg>    Specify output format (j - json, e - eps, s - svg) (eg. esj, je, sj, etc.)
- -p,--pass <arg>   Give the password
- -u,--user <arg>   Give the username
+ -c,--cello          This enables Cello Mode of operation
+ -d,--debug          This enables all the debug printing
+ -f,--format <arg>   Specify output format (j - json, e - eps, s - svg)
+                     (eg. esj, je, sj, etc.
+ -h,--help           Show help information.
+ -i,--init <arg>     Give the initialization (*.ini) file, 3D
+                     initalization (*_3d.ini) file.
+ -o,--out <arg>      Specify the output directory, Defaults to the output
+                     folder
+ -p,--pass <arg>     Give the password
+ -u,--user <arg>     Give the username
  ```
 
 The Java flag [-Xmx????m] will ensure that ???? Megabytes of RAM is allocated for the Java virtual machine. This might be necessary in scenarios where the computer might by default allocate a smaller chunk of memory.
